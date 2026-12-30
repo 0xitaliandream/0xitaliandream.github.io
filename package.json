@@ -1,0 +1,10 @@
+{
+  "name": "mioblog",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "dev": "node src/dev.mjs",
+    "new": "node src/new.mjs"
+  }
+}
